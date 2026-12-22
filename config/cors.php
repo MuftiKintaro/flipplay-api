@@ -17,7 +17,7 @@ return [
 
     'paths' => ['api/*', 'sanctum/csrf-cookie'],
 
-    'allowed_methods' => ['*'],
+    'allowed_origins' => ['https://flipplay-frontend-wheat.vercel.app'],
 
     'allowed_origins' => ['*'],
 
